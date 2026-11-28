@@ -255,7 +255,8 @@ LOGIN_TEMPLATE = """
         <div class="flex justify-center mb-6">
             <div class="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center text-white text-2xl shadow-lg">⚡</div>
         </div>
-        <h1 class="text-xl font-bold text-center text-slate-900 mb-6">Restricted Access</h1>
+        <h1 class="text-xl font-bold text-center text-slate-900 mb-2">Restricted Access</h1>
+        <p class="text-xs text-center text-slate-500 mb-6">Enter the secret key to access the panel.</p>
         
         {% if error %}
         <div class="bg-red-50 text-red-600 text-sm p-3 rounded-lg mb-4 text-center border border-red-200">{{ error }}</div>
@@ -304,7 +305,9 @@ HTML_TEMPLATE = """
 
         <!-- Top Nav -->
         <div class="flex justify-between items-center mb-2">
-            <div class="text-lg font-bold">Rexi Panel</div>
+            <div class="text-lg font-bold flex items-center gap-2">
+                Rexi Panel <span class="text-[10px] bg-slate-900 text-white px-2 py-0.5 rounded-full">v2.0</span>
+            </div>
             <a href="/logout" class="text-xs font-bold text-red-500 hover:text-red-700 bg-red-50 px-3 py-1.5 rounded-lg transition">Logout</a>
         </div>
 
